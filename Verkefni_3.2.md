@@ -1,0 +1,1 @@
+# [Verkefni 3.2 geymslukassi](Verkefni_verk_3.2)
