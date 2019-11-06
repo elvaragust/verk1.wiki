@@ -1,3 +1,3 @@
 # Verkefni 3
 >
-* ## [Arduino hulstur](Arduino_hulstur)
+* ## [Arduino hulstur 3.1](Arduino_hulstur)
