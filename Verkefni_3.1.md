@@ -10,4 +10,6 @@
 * Ég notaði mikið af boxum og hollow boxum til að gera göt í boxið fyrir arduino'ið
 * Til að skoða nánar | https://www.tinkercad.com/things/aY8GoAfu42n-amazing-kasi/edit
 * Til að sjá betur [ýttu hér](https://github.com/elvaragust/verk1/blob/master/Amazing%20Kasi%20(3).stl)
-* Lokamynd 
+* Lokamynd
+
+![hallo](https://github.com/elvaragust/verk1/blob/master/www.youtube.com%20-%20Google%20Chrome%2011_8_2019%2011_51_02%20AM%20(2).png)
