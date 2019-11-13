@@ -5,3 +5,7 @@
 * þetta er mynd af boxinu 
 
 ![ece](https://github.com/elvaragust/verk1/blob/master/Screenshot%2011_13_2019%203_59_24%20PM%20(2).png)
+
+* herna er respitory af myndinni en út af einhverri ástæðu þa kemur ekki texti á boxið
+
+[yttu hér](https://github.com/elvaragust/verk1/blob/master/boxinkscape2.svg)
