@@ -85,5 +85,14 @@ void loop()
 
 **Timeout** þarf ekki að nota en það er hversu margar míkrósekúndur þú vilt bíða þangað til að púlsinn byrjar venjulega er hann settur á 1 sekúndu
  ##  5.6 Project 5: Mood Cue (MC)
+   ### 1. 
+e. capacitor virkar eins og battery hann getur haldið inni í sér rafmagni og svo sent það út í ákveðnu magmi og á akveðnum tíma.
+   ### 2. 
+servo motor var notaður fyrst í fjærstýrða bíla og er meira notað næuna í róbota og þessu mótor hefur bara verið notaður í það og er frekar góður í því en það er hægt að breyta honum í 360* en það er aðeins meiri vinna
  ##  5.7 Project 6: Light Theremin (LT)
+   ### 1. 
+duty cycle virkar þannig að hann sendir púls á einhverjum ákveðnum tíma og segjum eins og ég set hann á 60% þá sendir hann púls 60/100 sinnum eða 6 sinnum púls og svo 4 bil og svo aftur og aftur. svo getur þetta breyst með frequnzy og duty cycleið breytist eftir hversu nálægt þú ert frá t.d. einhverjum skynjara og því leingra sem þú ert í burtu hækkar tíðnin
+   ### 2. 
+tíðni er mæld með hversu oft hljóð alda fer fram hjá hverja sekúndu
+
   
